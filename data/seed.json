@@ -1,0 +1,17 @@
+{
+  "students": [
+    { "name": "Ananya Sharma", "grade": "12", "subjects": "Physics, Mathematics", "parent_name": "S. Sharma", "parent_phone": "9000000001", "monthly_fee": 2500 },
+    { "name": "Rohan Patil", "grade": "12", "subjects": "Chemistry", "parent_name": "M. Patil", "parent_phone": "9000000002", "monthly_fee": 2000 },
+    { "name": "Meera Joshi", "grade": "11", "subjects": "Mathematics", "parent_name": "K. Joshi", "parent_phone": "9000000003", "monthly_fee": 1800 },
+    { "name": "Kabir Singh", "grade": "12", "subjects": "Physics", "parent_name": "R. Singh", "parent_phone": "9000000004", "monthly_fee": 2500 },
+    { "name": "Sara Khan", "grade": "10", "subjects": "Science", "parent_name": "A. Khan", "parent_phone": "9000000005", "monthly_fee": 1500 },
+    { "name": "Dev Iyer", "grade": "12", "subjects": "Mathematics", "parent_name": "P. Iyer", "parent_phone": "9000000006", "monthly_fee": 2200 },
+    { "name": "Nisha Rao", "grade": "11", "subjects": "Chemistry", "parent_name": "L. Rao", "parent_phone": "9000000007", "monthly_fee": 1800 },
+    { "name": "Arjun Desai", "grade": "12", "subjects": "Physics, Chemistry", "parent_name": "V. Desai", "parent_phone": "9000000008", "monthly_fee": 3000 }
+  ],
+  "classes": [
+    { "name": "Grade 12 Physics", "subject": "Physics", "schedule": "Mon / Wed 5:00 pm" },
+    { "name": "Grade 12 Mathematics", "subject": "Mathematics", "schedule": "Tue / Thu 5:00 pm" },
+    { "name": "Chemistry batch", "subject": "Chemistry", "schedule": "Sat 10:00 am" }
+  ]
+}
